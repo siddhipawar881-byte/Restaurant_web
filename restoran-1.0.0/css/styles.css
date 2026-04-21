@@ -1,0 +1,132 @@
+/* Global Theme */
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff; /* white background */
+    margin: 0;
+    color: #222; /* dark text */
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Form Card */
+.form-box {
+    background: #e4dbdb; /* black card */
+    padding: 30px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+.form-box h2 {
+    color: #ff8c00; /* orange */
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #acb7b9;
+    color: rgb(255, 255, 255);
+}
+
+/* Input focus */
+.form-box input:focus {
+    outline: 2px solid #ff8c00;
+}
+
+/* Primary Button */
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background: #ff8c00; /* orange */
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.form-box button:hover {
+    background: #e67600;
+}
+
+/* Back Button */
+.back-btn {
+    background: #333;
+}
+
+.back-btn:hover {
+    background: #555;
+}
+
+/* Links */
+.form-box a {
+    color: #ff8c00;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.form-box a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .form-box {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+.form-box input,
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    box-sizing: border-box; /* 🔥 VERY IMPORTANT */
+    border-radius: 6px;
+}
+
+/* Make all inputs consistent */
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #acb7b9;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* Focus effect */
+.form-box input:focus {
+    background-color: #8fa3a6;
+    outline: 2px solid #ff8c00;
+}
+
+/* Fix Chrome autofill */
+.form-box input:-webkit-autofill,
+.form-box input:-webkit-autofill:hover,
+.form-box input:-webkit-autofill:focus,
+.form-box input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0px 1000px #acb7b9 inset !important;
+    -webkit-text-fill-color: #ffffff !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
